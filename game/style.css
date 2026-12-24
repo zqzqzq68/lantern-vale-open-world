@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #101826;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(255, 190, 90, 0.22), transparent 34%),
+    radial-gradient(circle at 82% 85%, rgba(70, 150, 190, 0.20), transparent 38%),
+    linear-gradient(160deg, #16233a 0%, #0d1524 58%, #08101d 100%);
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  background: #79b56a;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+}
+#vignette {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 140px rgba(4, 10, 20, 0.42);
+}
